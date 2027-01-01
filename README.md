@@ -16,14 +16,14 @@
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, SQL, Rust, React, GSAP, Framer Motion, TanStack, Vite, Next.js, Node.js, NestJS, Express, Firebase, MySQL, PostgreSQL, Redis, MongoDB, Linux, Docker, Podman, WebStorm, Git, Webpack, Postman, Reqable, DataGrip, Gen AI, LangChain, LangGraph, CrewAI, Codex, Claude, OpenCode"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="592 commits, 4 pull requests, 1 issues, 0 stars, 51 repositories"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 80.8%, JavaScript 8.9%, CSS 3.6%, Rust 2.4%, HTML 2.1%, Python 1.8%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="656 commits, 4 pull requests, 1 issues, 9 stars, 52 repositories"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 54.6%, HTML 33.3%, JavaScript 6.2%, CSS 2.5%, Rust 1.6%, Python 1.2%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/radar-dark.svg"><img src="profile/cards/radar-light.svg" width="100%" alt="Radar graph of languages: TypeScript 80.8%, JavaScript 8.9%, CSS 3.6%, Rust 2.4%, HTML 2.1%, Python 1.8%, SQL 0.4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/radar-dark.svg"><img src="profile/cards/radar-light.svg" width="100%" alt="Radar graph of languages: TypeScript 54.6%, HTML 33.3%, JavaScript 6.2%, CSS 2.5%, Rust 1.6%, Python 1.2%, Svelte 0.5%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="865 contributions in the past year, longest streak 25 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="869 contributions in the past year, longest streak 26 days"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="592 commits, 865 contributions, 51 repositories, 5 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="656 commits, 869 contributions, 52 repositories, 5 followers"></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spline-year-dark.svg"><img src="profile/cards/spline-year-light.svg" width="100%" alt="Contributions and commits over the last 12 months"></picture>
 <br>
