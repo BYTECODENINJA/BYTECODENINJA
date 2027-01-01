@@ -92,8 +92,11 @@ const wrap = (s, n) => s.split(/\s+/).reduce((l, w) => {
 }, ['']).filter(Boolean);
 
 /* ---------- icons ---------- */
-const slugs = { 'Node.js': 'nodedotjs', 'Next.js': 'nextdotjs', GSAP: 'greensock', 'Framer Motion': 'framer', TanStack: 'reactquery', Gmail: 'gmail', Express: 'express', 'Tailwind CSS': 'tailwindcss' };
+const slugs = { 'Node.js': 'nodedotjs', 'Next.js': 'nextdotjs', Codex: 'openai', GSAP: 'greensock', 'Framer Motion': 'framer', TanStack: 'reactquery', Gmail: 'gmail', Express: 'express', 'Tailwind CSS': 'tailwindcss' };
 const line = {
+  'Gen AI': 'M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z',
+  LangGraph: 'M5 5h4v4H5z M15 5h4v4h-4z M10 15h4v4h-4z M9 7h6 M7 9l4 6 M17 9l-4 6',
+  CrewAI: 'M7 5h4v4H7z M14 7h3v3h-3z M4 19v-6h10v6 M16 13h4v6',
   LinkedIn: 'M4 4h16v16H4z M8 10v7 M8 7v.5 M12 17v-7 M12 13c0-4 5-4 5 0v4',
   Outlook: 'M3 5h18v14H3z M3 6l9 7 9-7',
   Portfolio: 'M3 7h18v13H3z M9 7V4h6v3 M3 12h18',

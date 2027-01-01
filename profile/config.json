@@ -65,6 +65,15 @@
       "Postman",
       "Reqable",
       "DataGrip"
+    ],
+    "AI tools": [
+      "Gen AI",
+      "LangChain",
+      "LangGraph",
+      "CrewAI",
+      "Codex",
+      "Claude",
+      "OpenCode"
     ]
   },
   "hideLanguages": [
