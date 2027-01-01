@@ -1,0 +1,274 @@
+{
+  "username": "BYTECODENINJA",
+  "name": "JOSEPH",
+  "role": "Full stack developer and AI Engineer leveraging software craftsmanship and Super Intelligence",
+  "location": "Nairobi, Kenya",
+  "accent": "#D4F224",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": null,
+    "backgroundTolerance": 48
+  },
+  "about": [
+    {
+      "date": "this week",
+      "message": "learning: Rust, one package tool at a time"
+    },
+    {
+      "date": "Dec 2026",
+      "message": "work on FluxLearn"
+    },
+    {
+      "date": "Feb-May 2026",
+      "message": "fullstack attachment, Makueni Tech and Innovation Hub"
+    },
+    {
+      "date": "2024",
+      "message": "start Diploma in Computer Science, Co-op University of Kenya"
+    }
+  ],
+  "stack": {
+    "Languages": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "Rust"
+    ],
+    "Frontend": [
+      "React",
+      "GSAP",
+      "Framer Motion",
+      "TanStack",
+      "Vite",
+      "Next.js"
+    ],
+    "Backend": [
+      "Node.js",
+      "NestJS",
+      "Express",
+      "Firebase"
+    ],
+    "Databases": [
+      "MySQL",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB"
+    ],
+    "Tools": [
+      "Linux",
+      "Docker",
+      "Podman",
+      "WebStorm",
+      "Git",
+      "Webpack",
+      "Postman",
+      "Reqable",
+      "DataGrip"
+    ]
+  },
+  "hideLanguages": [
+    "Jupyter Notebook"
+  ],
+  "projects": [
+    {
+      "name": "Cora",
+      "kind": "AI, web research",
+      "image": "profile/assets/cora.png",
+      "url": "https://github.com/BYTECODENINJA/cora",
+      "description": "A local web-research assistant. Describe what you want and it explores curated sites with a Chromium browser and an LLM, then returns links and short recommendations.",
+      "highlights": [
+        "8 workflows",
+        "Host allowlist"
+      ],
+      "tags": [
+        "Python",
+        "LLM"
+      ]
+    },
+    {
+      "name": "FluxLearn",
+      "kind": "Education, fullstack",
+      "image": "profile/assets/fluxlearn.png",
+      "url": "https://github.com/BYTECODENINJA/FluxLearn",
+      "description": "A smart education platform in a pnpm monorepo, with a Next.js web app and an Express and MongoDB API.",
+      "highlights": [
+        "Monorepo",
+        "Fullstack"
+      ],
+      "tags": [
+        "Next.js",
+        "Express",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Jetsam",
+      "kind": "Linux, systems",
+      "image": "profile/assets/jetsam.png",
+      "url": "https://github.com/BYTECODENINJA/jetsam",
+      "description": "A usage-aware package companion for Arch Linux, written in Rust.",
+      "highlights": [
+        "Rust workspace",
+        "GPL-3.0"
+      ],
+      "tags": [
+        "Rust",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Finguard",
+      "kind": "Frontend, web",
+      "image": "profile/assets/finguard.png",
+      "url": "https://github.com/BYTECODENINJA/finguard",
+      "description": "A responsive fintech landing page with GSAP scroll animation and Framer Motion cursor and micro-interactions.",
+      "highlights": [
+        "Responsive",
+        "Animated"
+      ],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Carlture",
+      "kind": "Frontend, web",
+      "image": "profile/assets/carlture.png",
+      "url": "https://github.com/BYTECODENINJA/carlture",
+      "live": "https://carlture.vercel.app",
+      "description": "A vibrant portfolio project for practicing UI craft: design tokens, scroll-driven motion, custom cursors, interactive WebGL and responsive editorial layouts. Pure front-end, no backend.",
+      "highlights": [
+        "100 responsive",
+        "Work of art",
+        "A+ code grade"
+      ],
+      "tags": [
+        "Vite",
+        "JavaScript",
+        "Tailwind CSS",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "K-Tech",
+      "kind": "Frontend, web",
+      "image": "profile/assets/K-Tech.png",
+      "url": "https://github.com/BYTECODENINJA/K-Tech",
+      "live": "https://k-tech-six.vercel.app",
+      "description": "A fully responsive frontend website for a tech company, built in detail with Vite and React.",
+      "highlights": [
+        "100% responsive",
+        "<50ms load time",
+        "SEO friendly"
+      ],
+      "tags": [
+        "JavaScript",
+        "Vite",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "Easy Auth",
+      "kind": "Authentication, backend",
+      "image": "profile/assets/easy-Auth.png",
+      "url": "https://github.com/BYTECODENINJA/Easy-Auth",
+      "description": "A production-ready authentication and task management API built with NestJS: JWT with refresh tokens, email verification via Resend, role-based access control and a full CRUD task system.",
+      "highlights": [
+        "Scalable",
+        "Clean code"
+      ],
+      "tags": [
+        "PostgreSQL",
+        "NestJS",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Nexivent",
+      "kind": "Microservices, backend",
+      "image": "profile/assets/Nexivent.png",
+      "url": "https://github.com/BYTECODENINJA/Nexivent",
+      "description": "A TypeScript and NestJS event-management backend as a microservice monorepo: accounts, event publishing, ticket purchase and check-in, and async email. An API gateway forwards to Auth, Events and Tickets services.",
+      "highlights": [
+        "Scalable",
+        "Clean code"
+      ],
+      "tags": [
+        "PostgreSQL",
+        "NestJS",
+        "Redis"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/BYTECODENINJA"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/joseph-mulwa808"
+    },
+    {
+      "label": "Gmail",
+      "url": "mailto:josephmulwa8055@gmail.com"
+    },
+    {
+      "label": "Outlook",
+      "url": "mailto:josephmulwa808@outlook.com"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://joseph-m-tau.vercel.app"
+    }
+  ],
+  "visitorBadge": true,
+  "intro": [
+    "Hello, I'm Joseph Mulwa, and I see the internet brought you to me. Smart move, internet. It usually just delivers cat videos and strong opinions about tabs versus spaces.",
+    "Here's the thing: I'm a Fullstack JavaScript developer. Genius? I wouldn't say that myself. I'd let the commit history say it. I build frontends that make designers cry (the good kind of crying), backends that stay upright when traffic shows up uninvited, and system designs that laugh at the phrase \"just a small change request.\" No suit of armor. I've got a terminal, an unreasonable amount of opinions about clean code, and enough chai to power a small arc reactor.",
+    "Bugs? I don't fix them. I sit them down, have a mature conversation and they see reason. Deadlines are suggestions with a dramatic soundtrack. Legacy code is archaeology: less treasure, more // TODO: fix later (2019).",
+    "Every legend needs a mission and a vision. Mine came with fewer explosions than the other guy's."
+  ],
+  "mission": "Turn ambitious ideas into useful, expressive systems. Clean code, sane architecture, tests that actually test: the kind of codebase the next maintainer opens and says \"thank you\" instead of drafting a restraining order. Make it work, make it beautiful, make it fast. In that order. Usually.",
+  "vision": "A world where great software is forged with obsessive craft and shipped everywhere, where the work does the talking, the résumé takes a nap, and I'm the engineer teams call when the problem is hard, the deadline is rude, and the stack runs from pixel to database to pipeline.",
+  "facts": [
+    [
+      "Who am I",
+      "Joseph Mulwa, a fullstack developer who turns ambitious ideas into working software."
+    ],
+    [
+      "Ask me about",
+      "React, JavaScript, Node.js, OOP, System Design"
+    ],
+    [
+      "Currently forging",
+      "Docker, Kubernetes, Jenkins: because a great app nobody can deploy is just a very expensive hobby."
+    ],
+    [
+      "How to reach me",
+      "josephmulwa8055@gmail.com · josephmulwa808@outlook.com"
+    ],
+    [
+      "Know more about me",
+      "joseph-m-tau.vercel.app"
+    ]
+  ],
+  "focus": [
+    "Fullstack Development",
+    "System Design",
+    "AI Engineering",
+    "Linux",
+    "DevOps and Hosting"
+  ],
+  "quote": {
+    "text": "Waste no more time arguing what a good man should be. Be one.",
+    "by": "Marcus Aurelius"
+  },
+  "signoff": [
+    "Always write clean code. You never know if the person maintaining it is a psychopath.",
+    "Thanks for stopping by. Star a repo on your way out, it's the polite thing to do."
+  ]
+}
