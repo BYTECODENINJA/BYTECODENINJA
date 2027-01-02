@@ -17,9 +17,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, SQL, Rust, React, GSAP, Framer Motion, TanStack, Vite, Next.js, Node.js, NestJS, Express, Firebase, MySQL, PostgreSQL, Redis, MongoDB, Linux, Docker, Podman, WebStorm, Git, Webpack, Postman, Reqable, DataGrip, Gen AI, LangChain, LangGraph, CrewAI, Codex, Claude, OpenCode"></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="656 commits, 4 pull requests, 1 issues, 9 stars, 52 repositories"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 54.6%, HTML 33.3%, JavaScript 6.2%, CSS 2.5%, Rust 1.6%, Python 1.2%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 54.6%, HTML 33.2%, JavaScript 6.3%, CSS 2.5%, Rust 1.6%, Python 1.2%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/radar-dark.svg"><img src="profile/cards/radar-light.svg" width="100%" alt="Radar graph of languages: TypeScript 54.6%, HTML 33.3%, JavaScript 6.2%, CSS 2.5%, Rust 1.6%, Python 1.2%, Svelte 0.5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/radar-dark.svg"><img src="profile/cards/radar-light.svg" width="100%" alt="Radar graph of languages: TypeScript 54.6%, HTML 33.2%, JavaScript 6.3%, CSS 2.5%, Rust 1.6%, Python 1.2%, Svelte 0.5%"></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="869 contributions in the past year, longest streak 26 days"></picture>
 <br>
